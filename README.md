@@ -87,7 +87,7 @@ git clone https://github.com/sharmasiddhi2302-maker/foodmart-ecommerce.git
 ### 2. Navigate to Project Directory
 
 ```bash
-cd foodmart-ecommerce
+cd myecommerce
 ```
 
 ### 3. Create Virtual Environment
