@@ -21,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-an6%vl-vrm04q9f(ru&$1flt7l(k=3026y%(_a$#(l6!y5yn=e'
+SECRET_KEY = os.getenv("DJANGO_SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -134,5 +134,7 @@ LOGOUT_REDIRECT_URL = 'home'
 
 SECURE_CROSS_ORIGIN_OPENER_POLICY = "same-origin-allow-popups"
 
-RAZORPAY_KEY_ID = "rzp_test_Sd7RuqLUCTd9sZ"
-RAZORPAY_KEY_SECRET = "oh3LWJiRRG3ByWSFbTha06nc"
+
+RAZORPAY_KEY_ID = os.getenv("RAZORPAY_KEY_ID")
+
+RAZORPAY_KEY_SECRET = os.getenv("RAZORPAY_KEY_SECRET")
